@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "songzhiyun"
+version = "0.1.0"
+description = "松智云 网页截图 API Python SDK"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = ["requests>=2.25"]
+keywords = ["screenshot", "songzhiyun", "api"]
+
+[project.urls]
+Homepage = "https://songzhiyun.com"
+Repository = "https://github.com/xuelb1983/sdk-python"
+
+[tool.setuptools.packages.find]
+include = ["songzhiyun*"]
